@@ -1,0 +1,12 @@
+torch>=2.3
+transformers>=4.44
+accelerate>=0.34
+huggingface_hub>=0.24
+pandas>=2.0
+pyarrow>=14
+numpy
+soundfile
+soxr
+librosa
+jiwer>=3.0
+pyyaml

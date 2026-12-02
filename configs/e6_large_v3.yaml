@@ -1,0 +1,11 @@
+# E6: Whisper large-v3 on IndicVoices Santali only (H100 80 GB, ~9 h).
+# Result (test): WER 27.8, CER 8.8 — the best model so far. See results/e6_large_v3/
+experiment: "E6 whisper-large-v3, IndicVoices only"
+base_model: openai/whisper-large-v3
+processor_fallback: openai/whisper-large-v3
+learning_rate: 5.0e-6
+warmup_steps: 500
+epochs: 3
+per_device_batch: 16
+grad_accum: 4
+num_workers: 16

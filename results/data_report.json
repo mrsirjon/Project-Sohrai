@@ -1,0 +1,106 @@
+{
+  "repo": "ai4bharat/IndicVoices",
+  "revision": "c96f9088f138cf89d419da7e8e643e1f05c00a87",
+  "config": "santali",
+  "splits": [
+    "valid",
+    "train"
+  ],
+  "read_modes": {
+    "valid": "parquet column projection",
+    "train": "parquet column projection"
+  },
+  "columns": {
+    "text": [
+      "text",
+      "verbatim",
+      "normalized"
+    ],
+    "speaker": "speaker_id",
+    "duration": "duration",
+    "key": null
+  },
+  "filters": {
+    "min_duration": 0.5,
+    "max_duration": 30.0,
+    "max_label_tokens": 440,
+    "min_olchiki_ratio": 0.95,
+    "remove_tags": true
+  },
+  "spelling_rules_version": "spelling-v1-2cae0b331e",
+  "spelling_rewrites": {
+    "ᱡᱟᱦᱟ→ᱡᱟᱦᱟᱸ": 224,
+    "ᱱᱤᱭᱟ→ᱱᱤᱭᱟᱹ": 94,
+    "ᱠᱟᱢᱤ→ᱠᱟᱹᱢᱤ": 213,
+    "ᱟᱰᱤ→ᱟᱹᱰᱤ": 525,
+    "ᱛᱟᱸᱦᱮᱱᱟ→ᱛᱟᱦᱮᱱᱟ": 269,
+    "ᱛᱟᱦᱮᱫ→ᱛᱟᱦᱮᱸᱫ": 191,
+    "ᱡᱟᱸᱦᱟ→ᱡᱟᱦᱟᱸ": 366,
+    "ᱡᱟᱸᱦᱟᱭ→ᱡᱟᱦᱟᱭ": 168,
+    "ᱵᱷᱟᱹᱜᱮ→ᱵᱷᱟᱜᱮ": 150,
+    "ᱠᱚᱸᱦᱚ→ᱠᱚᱦᱚᱸ": 66,
+    "ᱥᱮᱹᱨᱮᱹᱧ→ᱥᱮᱨᱮᱧ": 170,
+    "ᱠᱟᱴᱤᱡ→ᱠᱟᱹᱴᱤᱡ": 95
+  },
+  "tags_removed": 6319,
+  "rows_read": 226981,
+  "removed": {
+    "no_olchiki_transcript": 786,
+    "no_speaker": 0,
+    "duration_out_of_range": 4770,
+    "too_many_label_tokens": 15176,
+    "exact_duplicate_within_split": 200
+  },
+  "excluded": {
+    "e0_test_speakers_or_references": 2631,
+    "common_voice_test_dev_sentences": 0,
+    "train_rows_repeating_a_valid_seen_utterance": 438
+  },
+  "e0_link": "speaker_id",
+  "held_out_inputs": {
+    "spelling_rules": "12 rules from spelling-v1-2cae0b331e.csv",
+    "e0_test_speakers": 11,
+    "e0_test_references": 46,
+    "common_voice_test_dev_sentences": 213
+  },
+  "splits_summary": [
+    {
+      "split": "dev",
+      "clips": 6399,
+      "speakers": 30,
+      "hours": 10.94
+    },
+    {
+      "split": "test",
+      "clips": 6460,
+      "speakers": 30,
+      "hours": 11.02
+    },
+    {
+      "split": "train",
+      "clips": 187817,
+      "speakers": 803,
+      "hours": 311.59
+    },
+    {
+      "split": "valid_seen",
+      "clips": 2304,
+      "speakers": 289,
+      "hours": 3.6
+    }
+  ],
+  "leak_checks": {
+    "train_speakers_in_dev_or_test": 0,
+    "dev_test_speakers_shared": 0,
+    "dev_or_test_speakers_in_valid_seen": 0,
+    "e0_speakers_left": 0,
+    "e0_references_left": 0,
+    "cv_sentences_left": 0
+  },
+  "split_mode": "own_test",
+  "dev_speakers": 30,
+  "test_speakers": 30,
+  "manifest_rows": 202980,
+  "manifest_fingerprint": "7d897a1d511d190ec285196905dfc889947e38662313fcb9e2975ae983868c9a",
+  "seed": 42
+}

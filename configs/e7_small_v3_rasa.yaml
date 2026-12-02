@@ -1,0 +1,15 @@
+# E7: continue from v2 (E5) with the same IndicVoices data + AI4Bharat Rasa Santali (44 h, 2 studio voices).
+# Question: does clean studio speech help on unseen IndicVoices speakers?
+# Result: test WER 30.9 -> 30.6 (paired interval -0.49 to -0.12, small but real); rasa_test 38.2 -> 29.0.
+experiment: "E7 whisper-small v3 = v2 + Rasa Santali (train split)"
+base_model: mrsirjon/sohrai-whisper-small-sat-v2   # private on the Hub; set to your own v2 checkpoint
+processor_fallback: openai/whisper-small
+use_rasa: true
+rasa_weight: 1
+learning_rate: 5.0e-6      # continuing from v2: half the original rate protects what it already knows
+warmup_steps: 300
+epochs: 1                  # v2 has already seen IndicVoices three times
+per_device_batch: 16
+grad_accum: 4              # effective batch 64, same as E5/E6
+price_per_hour: 0.53       # Vast.ai RTX 4090 used for the reported run
+push_to_hub_repo: null     # e.g. your-name/sohrai-whisper-small-sat-v3 (created private, never the base repo)

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+audio/
+inputs/
+*.int16
+*.safetensors
+*.bin
+*.pt
+final_predictions.csv
+.env
+.pytest_cache/

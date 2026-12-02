@@ -1,0 +1,11 @@
+# E5 (model "v2"): openai/whisper-small fine-tuned on IndicVoices Santali (+ IndicTTS Santali, 16 h).
+# Result (test, unseen speakers): WER 30.9, CER 10.3 — see results/e5_small_v2/
+experiment: "E5 whisper-small, IndicVoices + IndicTTS"
+base_model: openai/whisper-small
+learning_rate: 1.0e-5
+warmup_steps: 500
+epochs: 3
+per_device_batch: 16
+grad_accum: 4
+# IndicTTS was added from a private, pre-converted Ol Chiki copy (mrsirjon/sohrai-indictts-santali-olchiki);
+# that step lives in the original notebook and is not part of this package.

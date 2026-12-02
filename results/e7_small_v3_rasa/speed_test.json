@@ -1,0 +1,10 @@
+{
+  "clips_per_second": 50.1,
+  "peak_gpu_mem_gib": 22.2,
+  "steps_per_epoch": 3282,
+  "total_steps": 3282,
+  "train_hours": 1.2,
+  "dev_eval_hours": 0.2,
+  "total_hours": 1.4,
+  "estimated_cost_usd": 0.75
+}
